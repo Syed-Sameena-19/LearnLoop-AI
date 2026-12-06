@@ -4,6 +4,7 @@
 
 **Live demo:** [PASTE YOUR LIVE LINK HERE]
 **Built by:** Syed Sameena for Homingo Hack Days 2026 (Track C3: A tutor for every learner)
+Built with AI assistance (Claude). I designed the idea and the features.
 
 ## The problem
 Students preparing for exams have no personal tutor. They do not know which topics are weak, what to study first, or whether their studying is actually working. Most study apps only keep people busy.
