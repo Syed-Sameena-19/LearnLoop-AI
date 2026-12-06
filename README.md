@@ -37,4 +37,4 @@ A single-page web app (HTML, CSS, JavaScript). AI features (topic planning, ques
 - Progress is stored per browser, with no accounts yet.
 
 ## Run it
-Open `learnloop-web.html` on the Claude platform where it is hosted (see the live link above).
+Open learnloopAI-web.html on the Claude platform where it is hosted (see the live link above).
