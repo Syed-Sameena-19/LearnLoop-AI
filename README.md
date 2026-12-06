@@ -1,8 +1,7 @@
 # LearnLoop AI
 
-**An AI tutor that proves learning.** Type any subject you are preparing for, and LearnLoop finds your weak topics, teaches you, and then shows measured proof that you improved.
+**An AI tutor that proves learning.** Type any subject you are preparing for, and LearnLoop finds your weak topics, teaches you, and then measures whether you improved.
 
-**Live demo:** [PASTE YOUR LIVE LINK HERE]
 **Built by:** Syed Sameena for Homingo Hack Days 2026 (Track C3: A tutor for every learner)
 
 ## The problem
@@ -31,10 +30,16 @@ Students preparing for school, college and entrance exams, especially those who 
 ## Tech
 A single-page web app (HTML, CSS, JavaScript). AI features (topic planning, question generation, tutoring, grading of explanations, insights) are powered by Claude. Progress is stored in the learner's own browser, and no personal data is collected.
 
+## Files
+- `index.html`: the full app (interface and logic)
+- `LearnLoop_AI_Pitch_Deck.pdf`: pitch deck
+
 ## Limitations (honest notes)
 - Questions are AI-generated and can occasionally be wrong or mislabelled in difficulty.
 - The learning gains have not yet been tested at scale with real classes, so they are unproven.
 - Progress is stored per browser, with no accounts yet.
 
 ## Run it
-Open `learnloop-web.html` on the Claude platform where it is hosted (see the live link above).
+The AI features run through Claude on the platform where the app is hosted, so opening `index.html` directly from a computer shows the interface only. The demo video submitted with this project shows the full working flow.
+
+Built with AI assistance (Claude). I designed the idea and the features.
